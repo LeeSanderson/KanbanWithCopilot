@@ -23,6 +23,14 @@ const config: Config = {
     '!**/*.d.ts',
     '!**/node_modules/**',
   ],
+  moduleNameMapper: {
+    '^@/(.*)$': '<rootDir>/$1',
+  },
+  testTimeout: 10000,
+  // Add transform ignore patterns for ES modules
+  transformIgnorePatterns: [
+    'node_modules/(?!(@dnd-kit)/)',
+  ],
 }
 
 // createJestConfig is exported this way to ensure that next/jest can load the Next.js config which is async
