@@ -6,7 +6,6 @@ import {
   DragOverlay,
   DragStartEvent,
   DragEndEvent,
-  DragOverEvent,
   PointerSensor,
   useSensor,
   useSensors

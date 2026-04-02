@@ -1,7 +1,7 @@
 'use client'
 
 import React, { createContext, useContext, useReducer, ReactNode } from 'react';
-import { Board, Card, Column } from './types';
+import { Board, Card } from './types';
 
 // Actions for the board reducer
 type BoardAction =
